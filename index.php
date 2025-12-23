@@ -11,3 +11,10 @@ if (isset($_COOKIE['favorite_food'])) {
 }
 setcookie("favorite_food", "", time() - 3600, "/");
 ?>
+
+<?php
+session_start();
+$_SESSION['username'] = "SpongeBob";
+echo "Welcome {$_SESSION['username']}";
+session_destroy();
+?>
