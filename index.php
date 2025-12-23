@@ -18,3 +18,14 @@ $_SESSION['username'] = "SpongeBob";
 echo "Welcome {$_SESSION['username']}";
 session_destroy();
 ?>
+
+<?php
+
+$current_file = htmlspecialchars($_SERVER['PHP_SELF']);
+echo "<form action='{$current_file}' method='post'>";
+
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    echo "Form submitted via POST.";
+}
+?>
+
